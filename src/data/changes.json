@@ -1,5 +1,49 @@
 [
   {
+    "at": "2026-12-14",
+    "id": "hrse-ksa-hrse-ksa-hr-summit-expo-2027",
+    "kind": "changed",
+    "fields": {
+      "start": [
+        "2027-06-15",
+        "2026-09-01"
+      ],
+      "end": [
+        "2027-06-16",
+        "2026-09-02"
+      ]
+    }
+  },
+  {
+    "at": "2026-12-14",
+    "id": "hrse-ksa-hrse-ksa-hr-summit-expo-2027",
+    "kind": "changed",
+    "fields": {
+      "start": [
+        "2026-09-01",
+        "2027-06-15"
+      ],
+      "end": [
+        "2026-09-02",
+        "2027-06-16"
+      ]
+    }
+  },
+  {
+    "at": "2026-12-14",
+    "id": "hrdf-1-the-first-career-fair-2026",
+    "kind": "added",
+    "start": "2026-09-09",
+    "end": "2026-09-09"
+  },
+  {
+    "at": "2026-12-14",
+    "id": "disc-wadaef-sa-wadaef-jobs-exhibition-2026",
+    "kind": "added",
+    "start": "2026-09-27",
+    "end": "2026-09-29"
+  },
+  {
     "at": "2026-12-12",
     "id": "disc-ksa-hrleadersconference-com-hr-leaders-conference-riyadh-2027",
     "kind": "added",

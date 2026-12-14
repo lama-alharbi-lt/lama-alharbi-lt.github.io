@@ -50,7 +50,7 @@
       "https://mawsimi.hajjconfex.com/"
     ],
     "discovered": true,
-    "misses": 0
+    "misses": 1
   },
   {
     "id": "disc-campusconnect-kaust-edu-sa",
@@ -81,7 +81,7 @@
       "https://www.uj.edu.sa/en/alumni"
     ],
     "discovered": true,
-    "misses": 1
+    "misses": 2
   },
   {
     "id": "disc-alumni-iu-edu-sa",
@@ -92,5 +92,35 @@
     ],
     "discovered": true,
     "misses": 0
+  },
+  {
+    "id": "disc-haj-gov-sa",
+    "organizer": "Ministry of Hajj and Umrah (hosted at Umm Al-Qura University)",
+    "hint": "Discovered automatically (Careers Forum for Pilgrim Services (ملتقى الوظائف في خدمة ضيوف الرحمن)). Keep only HR / career events in Saudi Arabia.",
+    "urls": [
+      "https://www.haj.gov.sa"
+    ],
+    "discovered": true,
+    "misses": 1
+  },
+  {
+    "id": "disc-wadaef-sa",
+    "organizer": "Eastern Province Chamber (غرفة الشرقية)",
+    "hint": "Discovered automatically (Wadaef Jobs Exhibition (معرض وظائف)). Keep only HR / career events in Saudi Arabia.",
+    "urls": [
+      "https://wadaef.sa/ar/aboutus/"
+    ],
+    "discovered": true,
+    "misses": 0
+  },
+  {
+    "id": "disc-digitaltalentdialogue-com",
+    "organizer": "Digital Talent Ecosystem Dialogue",
+    "hint": "Discovered automatically (Digital Talent Ecosystem Dialogue – Saudi Edition). Keep only HR / career events in Saudi Arabia.",
+    "urls": [
+      "https://digitaltalentdialogue.com/saudi-arabia/"
+    ],
+    "discovered": true,
+    "misses": 1
   }
 ]
