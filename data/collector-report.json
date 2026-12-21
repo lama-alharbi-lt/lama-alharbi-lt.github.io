@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-14T18:36:37.436Z",
-  "today": "2026-12-14",
+  "at": "2026-12-21T10:08:00.176Z",
+  "today": "2026-12-21",
   "sources": [
     {
       "id": "hrse-ksa",
@@ -30,7 +30,7 @@
           "chars": 3426
         }
       ],
-      "accepted": 2,
+      "accepted": 1,
       "rejected": [],
       "model": "claude-haiku-5-5",
       "usage": {
@@ -41,7 +41,7 @@
           "ephemeral_5m_input_tokens": 0,
           "ephemeral_1h_input_tokens": 0
         },
-        "output_tokens": 602,
+        "output_tokens": 298,
         "output_tokens_details": {
           "thinking_tokens": 0
         },
@@ -49,7 +49,7 @@
         "inference_geo": "global",
         "speed": "standard"
       },
-      "returned": 2
+      "returned": 1
     },
     {
       "id": "saudi-hr-week",
@@ -126,14 +126,14 @@
           "url": "https://saudicareerfair.com/faq",
           "ok": true,
           "thin": false,
-          "chars": 3196
+          "chars": 3193
         }
       ],
       "accepted": 1,
       "rejected": [],
       "model": "claude-haiku-5-5",
       "usage": {
-        "input_tokens": 15299,
+        "input_tokens": 15298,
         "cache_creation_input_tokens": 0,
         "cache_read_input_tokens": 0,
         "cache_creation": {
@@ -157,7 +157,7 @@
           "url": "https://hrdf.org.sa/en/media-center/events/international-labor-market-conference/",
           "ok": true,
           "thin": false,
-          "chars": 8903
+          "chars": 8840
         },
         {
           "url": "https://www.hrsd.gov.sa/en/media-center/news/%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84%C2%A02026",
@@ -169,7 +169,7 @@
       "accepted": 0,
       "rejected": [
         {
-          "name": "Global Labor Market Conference",
+          "name": "Global Labor Market Conference (GLMC) 2026, third edition",
           "source_url": "https://www.hrsd.gov.sa/en/media-center/news/%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84%C2%A02026",
           "reasons": [
             "الدليل لا يذكر تاريخ النهاية"
@@ -178,14 +178,14 @@
       ],
       "model": "claude-haiku-5-5",
       "usage": {
-        "input_tokens": 8952,
+        "input_tokens": 8936,
         "cache_creation_input_tokens": 0,
         "cache_read_input_tokens": 0,
         "cache_creation": {
           "ephemeral_5m_input_tokens": 0,
           "ephemeral_1h_input_tokens": 0
         },
-        "output_tokens": 512,
+        "output_tokens": 404,
         "output_tokens_details": {
           "thinking_tokens": 0
         },
@@ -216,7 +216,7 @@
           "ephemeral_5m_input_tokens": 0,
           "ephemeral_1h_input_tokens": 0
         },
-        "output_tokens": 271,
+        "output_tokens": 287,
         "output_tokens_details": {
           "thinking_tokens": 0
         },
@@ -246,31 +246,15 @@
       "pages": [
         {
           "url": "https://rega.gov.sa/en/media-center/events/professional-step-forum/",
-          "ok": true,
+          "ok": false,
           "thin": false,
-          "chars": 5766
+          "chars": 0,
+          "error": "fetch failed"
         }
       ],
-      "accepted": 1,
+      "accepted": 0,
       "rejected": [],
-      "model": "claude-haiku-5-5",
-      "usage": {
-        "input_tokens": 4019,
-        "cache_creation_input_tokens": 0,
-        "cache_read_input_tokens": 0,
-        "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 0
-        },
-        "output_tokens": 255,
-        "output_tokens_details": {
-          "thinking_tokens": 0
-        },
-        "service_tier": "standard",
-        "inference_geo": "global",
-        "speed": "standard"
-      },
-      "returned": 1
+      "error": "لا توجد صفحة قابلة للقراءة (قد تكون محمّلة بالجافاسكربت أو محجوبة)"
     },
     {
       "id": "hrdf-1",
@@ -279,57 +263,65 @@
           "url": "https://www.hrdf.org.sa/en/media-center/events/job-fair-and-career-exhibition/",
           "ok": true,
           "thin": false,
-          "chars": 8663
+          "chars": 8600
         },
         {
           "url": "https://www.hrdf.org.sa/en/media-center/events/the-first-career-fair/",
           "ok": true,
           "thin": false,
-          "chars": 8912
+          "chars": 8849
         },
         {
           "url": "https://www.hrdf.org.sa/en/media-center/events/event002/",
           "ok": true,
           "thin": false,
-          "chars": 8660
+          "chars": 8597
         },
         {
           "url": "https://www.hrdf.org.sa/en/media-center/events/career-and-graduate-day/",
           "ok": true,
           "thin": false,
-          "chars": 8548
+          "chars": 8485
         },
         {
           "url": "https://www.hrdf.org.sa/en/media-center/events/guidance-forum/",
           "ok": true,
           "thin": false,
-          "chars": 8819
+          "chars": 8756
         },
         {
           "url": "https://www.hrdf.org.sa/en/media-center/events/carnivalpnu/",
           "ok": true,
           "thin": false,
-          "chars": 8766
+          "chars": 8703
         },
         {
           "url": "https://www.hrdf.org.sa/en/media-center/events/professional-forum/",
           "ok": true,
           "thin": false,
-          "chars": 8706
+          "chars": 8643
         }
       ],
-      "accepted": 4,
-      "rejected": [],
+      "accepted": 3,
+      "rejected": [
+        {
+          "name": "The First Career Fair",
+          "source_url": "https://www.hrdf.org.sa/en/media-center/events/the-first-career-fair/",
+          "reasons": [
+            "مدينة غير معرّفة: other"
+          ]
+        }
+      ],
       "model": "claude-haiku-5-5",
       "usage": {
-        "input_tokens": 25912,
+        "input_tokens": 25800,
         "cache_creation_input_tokens": 0,
         "cache_read_input_tokens": 0,
         "cache_creation": {
           "ephemeral_5m_input_tokens": 0,
           "ephemeral_1h_input_tokens": 0
         },
-        "output_tokens": 820,
+        "output_tokens": 972,
         "output_tokens_details": {
           "thinking_tokens": 0
         },
@@ -346,57 +338,65 @@
           "url": "https://www.hrdf.org.sa/en/media-center/events/imamu-career/",
           "ok": true,
           "thin": false,
-          "chars": 8598
+          "chars": 8535
         },
         {
           "url": "https://www.hrdf.org.sa/en/media-center/events/forum-business-and-technology/",
           "ok": true,
           "thin": false,
-          "chars": 8837
+          "chars": 8774
         },
         {
           "url": "https://www.hrdf.org.sa/en/media-center/events/career-week-at-imamu/",
           "ok": true,
           "thin": false,
-          "chars": 8754
+          "chars": 8691
         },
         {
           "url": "https://www.hrdf.org.sa/en/media-center/events/princess-nourah-university-career-day-shaping/",
           "ok": true,
           "thin": false,
-          "chars": 8881
+          "chars": 8818
         },
         {
           "url": "https://www.hrdf.org.sa/en/media-center/events/human-capacity-development-conference/",
           "ok": true,
           "thin": false,
-          "chars": 8686
+          "chars": 8623
         },
         {
           "url": "https://www.hrdf.org.sa/en/media-center/events/labor-market-seminar/",
           "ok": true,
           "thin": false,
-          "chars": 8859
+          "chars": 8796
         },
         {
           "url": "https://www.hrdf.org.sa/en/media-center/events/career-guides-forum-in-tech-college/",
           "ok": true,
           "thin": false,
-          "chars": 8433
+          "chars": 8370
         }
       ],
       "accepted": 2,
-      "rejected": [],
+      "rejected": [
+        {
+          "name": "Career Week at Imam Mohammad bin Saud Islamic",
+          "source_url": "https://www.hrdf.org.sa/en/media-center/events/career-week-at-imamu/",
+          "reasons": [
+            "الفعالية انتهت قبل بداية هذه السنة"
+          ]
+        }
+      ],
       "model": "claude-haiku-5-5",
       "usage": {
-        "input_tokens": 25954,
+        "input_tokens": 25842,
         "cache_creation_input_tokens": 0,
         "cache_read_input_tokens": 0,
         "cache_creation": {
           "ephemeral_5m_input_tokens": 0,
           "ephemeral_1h_input_tokens": 0
         },
-        "output_tokens": 485,
+        "output_tokens": 703,
         "output_tokens_details": {
           "thinking_tokens": 0
         },
@@ -404,7 +404,7 @@
         "inference_geo": "global",
         "speed": "standard"
       },
-      "returned": 2
+      "returned": 3
     },
     {
       "id": "step-ahead",
@@ -459,7 +459,7 @@
           "ephemeral_5m_input_tokens": 0,
           "ephemeral_1h_input_tokens": 0
         },
-        "output_tokens": 257,
+        "output_tokens": 249,
         "output_tokens_details": {
           "thinking_tokens": 0
         },
@@ -480,16 +480,8 @@
           "chars": 8605
         }
       ],
-      "accepted": 0,
-      "rejected": [
-        {
-          "name": "Careers Forum For Pilgrim Services",
-          "source_url": "https://mawsimi.hajjconfex.com/",
-          "reasons": [
-            "مدينة غير معرّفة: other"
-          ]
-        }
-      ],
+      "accepted": 1,
+      "rejected": [],
       "model": "claude-haiku-5-5",
       "usage": {
         "input_tokens": 7571,
@@ -499,7 +491,7 @@
           "ephemeral_5m_input_tokens": 0,
           "ephemeral_1h_input_tokens": 0
         },
-        "output_tokens": 281,
+        "output_tokens": 317,
         "output_tokens_details": {
           "thinking_tokens": 0
         },
@@ -517,21 +509,21 @@
           "url": "https://ksa.futurehrld.com/",
           "ok": true,
           "thin": false,
-          "chars": 13828
+          "chars": 13695
         }
       ],
       "accepted": 1,
       "rejected": [],
       "model": "claude-haiku-5-5",
       "usage": {
-        "input_tokens": 8681,
+        "input_tokens": 8608,
         "cache_creation_input_tokens": 0,
         "cache_read_input_tokens": 0,
         "cache_creation": {
           "ephemeral_5m_input_tokens": 0,
           "ephemeral_1h_input_tokens": 0
         },
-        "output_tokens": 247,
+        "output_tokens": 262,
         "output_tokens_details": {
           "thinking_tokens": 0
         },
@@ -627,31 +619,15 @@
       "pages": [
         {
           "url": "https://wadaef.sa/ar/aboutus/",
-          "ok": true,
+          "ok": false,
           "thin": false,
-          "chars": 698
+          "chars": 0,
+          "error": "fetch failed"
         }
       ],
-      "accepted": 1,
+      "accepted": 0,
       "rejected": [],
-      "model": "claude-haiku-5-5",
-      "usage": {
-        "input_tokens": 2262,
-        "cache_creation_input_tokens": 0,
-        "cache_read_input_tokens": 0,
-        "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 0
-        },
-        "output_tokens": 320,
-        "output_tokens_details": {
-          "thinking_tokens": 0
-        },
-        "service_tier": "standard",
-        "inference_geo": "global",
-        "speed": "standard"
-      },
-      "returned": 1
+      "error": "لا توجد صفحة قابلة للقراءة (قد تكون محمّلة بالجافاسكربت أو محجوبة)"
     },
     {
       "id": "disc-digitaltalentdialogue-com",
@@ -689,16 +665,16 @@
   "discovery": {
     "model": "claude-sonnet-5-5",
     "usage": {
-      "input_tokens": 148123,
+      "input_tokens": 251560,
       "cache_creation_input_tokens": 0,
       "cache_read_input_tokens": 0,
       "cache_creation": {
         "ephemeral_5m_input_tokens": 0,
         "ephemeral_1h_input_tokens": 0
       },
-      "output_tokens": 2396,
+      "output_tokens": 1692,
       "output_tokens_details": {
-        "thinking_tokens": 909
+        "thinking_tokens": 827
       },
       "service_tier": "standard",
       "inference_geo": "global",
@@ -708,16 +684,12 @@
         "web_fetch_requests": 0
       }
     },
-    "found": [
-      "https://www.haj.gov.sa",
-      "https://wadaef.sa/ar/aboutus/",
-      "https://digitaltalentdialogue.com/saudi-arabia/"
-    ]
+    "found": []
   },
   "summary": {
-    "added": 2,
-    "updated": 2,
-    "unchanged": 11,
+    "added": 1,
+    "updated": 0,
+    "unchanged": 12,
     "total": 19,
     "demoRemoved": 0
   }

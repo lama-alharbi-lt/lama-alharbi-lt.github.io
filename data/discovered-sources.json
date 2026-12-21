@@ -50,7 +50,7 @@
       "https://mawsimi.hajjconfex.com/"
     ],
     "discovered": true,
-    "misses": 1
+    "misses": 0
   },
   {
     "id": "disc-campusconnect-kaust-edu-sa",
@@ -81,7 +81,8 @@
       "https://www.uj.edu.sa/en/alumni"
     ],
     "discovered": true,
-    "misses": 2
+    "misses": 3,
+    "dropped": true
   },
   {
     "id": "disc-alumni-iu-edu-sa",
@@ -101,7 +102,7 @@
       "https://www.haj.gov.sa"
     ],
     "discovered": true,
-    "misses": 1
+    "misses": 2
   },
   {
     "id": "disc-wadaef-sa",
@@ -111,7 +112,7 @@
       "https://wadaef.sa/ar/aboutus/"
     ],
     "discovered": true,
-    "misses": 0
+    "misses": 1
   },
   {
     "id": "disc-digitaltalentdialogue-com",
@@ -121,6 +122,6 @@
       "https://digitaltalentdialogue.com/saudi-arabia/"
     ],
     "discovered": true,
-    "misses": 1
+    "misses": 2
   }
 ]

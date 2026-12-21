@@ -29,7 +29,7 @@
     "organizer": "Princess Nourah University",
     "official_url": "https://www.hrdf.org.sa/en/media-center/events/carnivalpnu/",
     "source_url": "https://www.hrdf.org.sa/en/media-center/events/carnivalpnu/",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "status": "confirmed",
     "evidence": "01 Feb 2026\n-\n05 Feb 2026"
   },
@@ -43,10 +43,10 @@
     "end": "2026-04-08",
     "city": "جدة",
     "venue": "Superdome - Jeddah",
-    "organizer": "King Abdulaziz University",
+    "organizer": "King Abdulaziz University with Nitaq Al-Aamal Company",
     "official_url": "https://www.hrdf.org.sa/en/media-center/events/event002/",
     "source_url": "https://www.hrdf.org.sa/en/media-center/events/event002/",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "status": "confirmed",
     "evidence": "06 Apr 2026\n-\n08 Apr 2026"
   },
@@ -81,7 +81,7 @@
     "organizer": "الجامعة الإسلامية بالمدينة المنورة - مركز الخريجين والتنمية المهنية",
     "official_url": "https://alumni.iu.edu.sa/careermeet/",
     "source_url": "https://alumni.iu.edu.sa/careermeet/",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "status": "tentative",
     "evidence": "24 - 25 شوال 1447هـ الموافق 12-13 أبريل 2026م"
   },
@@ -94,13 +94,13 @@
     "start": "2026-04-28",
     "end": "2026-04-30",
     "city": "الظهران",
-    "venue": "Exhibition Center, KFUPM",
+    "venue": "Exhibition Center, Building 54",
     "organizer": "جامعة الملك فهد للبترول والمعادن",
     "official_url": "https://events.kfupm.edu.sa/event/287/page/421-important-information",
     "source_url": "https://events.kfupm.edu.sa/event/287/page/421-important-information",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "status": "confirmed",
-    "evidence": "KFUPM Career Fair 2026 (28-30 April 2026): Important Information"
+    "evidence": "KFUPM Career Fair 2026 (28-30 April 2026): Important Information · Events Mgmt. (KFUPM events)"
   },
   {
     "id": "hrdf-2-career-day-al-imam-muhammad-ibn-saud-islamic-uni-2026",
@@ -115,7 +115,7 @@
     "organizer": "Al-Imam Muhammad bin Saud Islamic University",
     "official_url": "https://www.hrdf.org.sa/en/media-center/events/imamu-career/",
     "source_url": "https://www.hrdf.org.sa/en/media-center/events/imamu-career/",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "status": "confirmed",
     "evidence": "11 May 2026\n-\n14 May 2026"
   },
@@ -123,7 +123,7 @@
     "id": "hrdf-1-job-fair-and-career-exhibition-2026",
     "origin": "auto",
     "source_id": "hrdf-1",
-    "name_ar": "Taibah University Career Fair",
+    "name_ar": "Job Fair and Career Exhibition",
     "type": "career_fair",
     "start": "2026-06-15",
     "end": "2026-06-18",
@@ -132,7 +132,7 @@
     "organizer": "Taibah University",
     "official_url": "https://www.hrdf.org.sa/en/media-center/events/job-fair-and-career-exhibition/",
     "source_url": "https://www.hrdf.org.sa/en/media-center/events/job-fair-and-career-exhibition/",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "status": "confirmed",
     "evidence": "15 Jun 2026\n-\n18 Jun 2026"
   },
@@ -183,7 +183,7 @@
     "organizer": "Princess Nourah bint Abdulrahman University",
     "official_url": "https://www.hrdf.org.sa/en/media-center/events/princess-nourah-university-career-day-shaping/",
     "source_url": "https://www.hrdf.org.sa/en/media-center/events/princess-nourah-university-career-day-shaping/",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "status": "confirmed",
     "evidence": "Period\n15 Sep 2026\n-\n16 Sep 2026"
   },
@@ -233,13 +233,13 @@
     "start": "2027-01-17",
     "end": "2027-01-19",
     "city": "مكة المكرمة",
-    "venue": "جامعة ام القرى ، قاعة الملك سعود بن عبدالعزيز",
+    "venue": "Umm Al-Qura University, King Saud bin Abdulaziz Hall",
     "organizer": "Ministry of Hajj and Umrah",
     "official_url": "https://mawsimi.hajjconfex.com/",
     "source_url": "https://mawsimi.hajjconfex.com/",
-    "last_verified": "2026-12-12",
+    "last_verified": "2026-12-21",
     "status": "tentative",
-    "evidence": "17 - 19 يناير 2027م | 9 - 11 شعبان 1448هـ. جامعة ام القرى ، قاعة الملك سعود بن عبدالعزيز"
+    "evidence": "17 - 19 يناير 2027م | 9 - 11 شعبان 1448هـ.\nجامعة ام القرى ، قاعة الملك سعود بن عبدالعزيز"
   },
   {
     "id": "disc-ksa-hrleadersconference-com-hr-leaders-conference-riyadh-2027",
@@ -254,9 +254,9 @@
     "organizer": "Corporate Event Solutions Ltd",
     "official_url": "https://ksa.hrleadersconference.com/",
     "source_url": "https://ksa.hrleadersconference.com/",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "status": "tentative",
-    "evidence": "Hyatt Regency Hotel, Riyadh, Saudi Arabia 22 MAR 2027 | 08:00hrs",
+    "evidence": "Hyatt Regency Hotel, Riyadh, Saudi Arabia\n22 MAR 2027 | 08:00hrs",
     "name_en": "HR Leaders Conference Riyadh"
   },
   {
@@ -289,29 +289,29 @@
     "end": "2027-04-15",
     "city": "الرياض",
     "venue": "Marriott Riyadh Hotel",
-    "organizer": "TwoSide / The Future Event",
+    "organizer": "TwoSide",
     "official_url": "https://saudicareerfair.com/",
     "source_url": "https://saudicareerfair.com/",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "status": "tentative",
     "evidence": "14th and 15th April 2027 || Marriott Riyadh Hotel",
-    "note": "The FAQ page gives the dates as 21st and 22nd December 2027, which conflicts with the home page's 14th and 15th April 2027."
+    "note": "Home page and FAQ both give 14-15 April 2027 at Marriott Riyadh Hotel, so no date conflict was found."
   },
   {
     "id": "disc-ksa-futurehrld-com-the-future-of-hr-l-d-summit-awards-series-riyadh-2027",
     "origin": "auto",
     "source_id": "disc-ksa-futurehrld-com",
-    "name_ar": "The Future of HR & L&D Summit & Awards Series – Riyadh Edition",
+    "name_ar": "Capability to Consciousness – The Next Evolution of HR & L&D",
     "name_en": "The Future of HR & L&D Summit & Awards Series – Riyadh Edition",
     "type": "conference",
     "start": "2027-04-27",
     "end": "2027-04-27",
     "city": "الرياض",
-    "venue": null,
+    "venue": "Riyadh, KSA",
     "organizer": "Influence Exchange Group",
     "official_url": "https://ksa.futurehrld.com/",
     "source_url": "https://ksa.futurehrld.com/",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "status": "tentative",
     "evidence": "Taking place on 27th April 2027 in Riyadh-KSA bustling hub for business, talent and innovation"
   },
@@ -319,8 +319,8 @@
     "id": "hrse-ksa-hrse-ksa-hr-summit-expo-2027",
     "origin": "auto",
     "source_id": "hrse-ksa",
-    "name_ar": "HRSE KSA 2027 | HR Summit & Expo",
-    "name_en": "HRSE KSA | HR Summit & Expo",
+    "name_ar": "HRSE KSA 2026 | HR Summit & Expo",
+    "name_en": "HRSE KSA 2027 HR Summit & Expo",
     "type": "conference",
     "start": "2027-06-15",
     "end": "2027-06-16",
@@ -329,9 +329,9 @@
     "organizer": "Informa Connect",
     "official_url": "https://informaconnect.com/hrse-saudi/",
     "source_url": "https://informaconnect.com/hrse-saudi/",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "status": "tentative",
-    "evidence": "15 - 16 June 2027\nThe Arena Riyadh\n15 - 16 June 2027 | The Arena, Riyadh",
-    "note": "The banner and hero section say 15 - 16 June 2027, but the page header says 1-2 September 2026 for the 2026 edition."
+    "evidence": "15 - 16 June 2027 | The Arena, Riyadh",
+    "note": "Page title says HRSE KSA 2026 with dates 1-2 September, but the event banner and body state 15-16 June 2027 at The Arena Riyadh."
   }
 ]
